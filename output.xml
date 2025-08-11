@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.3 on win32)" generated="2025-08-10T17:15:49.621907" rpa="false" schemaversion="5">
+<suite id="s1" name="Testsuites" source="C:\Users\jendr\OneDrive\Documents\robot\testsuites.robot">
+<test id="s1-t1" name="Invalid Login" line="8">
+<kw name="Open Browser To Login Page" owner="keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-10T17:15:49.987605" level="INFO">Opening browser 'Chrome' to base url 'https://www.saucedemo.com/v1/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-10T17:15:49.987605" elapsed="2.287864"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-08-10T17:15:52.285462" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-08-10T17:15:52.275469" elapsed="0.009993"/>
+</kw>
+<status status="PASS" start="2025-08-10T17:15:49.986605" elapsed="2.299860"/>
+</kw>
+<kw name="Input Username" owner="keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-10T17:15:52.289464" level="INFO">Typing text 'locked_out_user' into text field 'id=user-name'.</msg>
+<arg>id=user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-10T17:15:52.288466" elapsed="0.141112"/>
+</kw>
+<arg>locked_out_user</arg>
+<status status="PASS" start="2025-08-10T17:15:52.286465" elapsed="0.143113"/>
+</kw>
+<kw name="Input Password" owner="keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-10T17:15:52.431600" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-10T17:15:52.431600" elapsed="0.311357"/>
+</kw>
+<arg>secret_sauce</arg>
+<status status="PASS" start="2025-08-10T17:15:52.430592" elapsed="0.312365"/>
+</kw>
+<kw name="Submit Login Button" owner="keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-10T17:15:52.743952" level="INFO">Clicking button 'LOGIN'.</msg>
+<arg>LOGIN</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-10T17:15:52.743952" elapsed="0.073252"/>
+</kw>
+<status status="PASS" start="2025-08-10T17:15:52.743952" elapsed="0.073252"/>
+</kw>
+<kw name="Verify Error Message" owner="keywords">
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-08-10T17:15:52.818201" level="INFO">Verifying element 'css:h3[data-test="error"]' contains exact text 'Epic sadface: Sorry, this user has been locked out.'.</msg>
+<arg>css:h3[data-test="error"]</arg>
+<arg>Epic sadface: Sorry, this user has been locked out.</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-08-10T17:15:52.818201" elapsed="0.022002"/>
+</kw>
+<status status="PASS" start="2025-08-10T17:15:52.817204" elapsed="0.022999"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-10T17:15:52.841201" elapsed="2.173956"/>
+</kw>
+<status status="PASS" start="2025-08-10T17:15:49.985640" elapsed="5.030453"/>
+</test>
+<test id="s1-t2" name="Valid Login" line="15">
+<kw name="Open Browser To Login Page" owner="keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-10T17:15:55.023158" level="INFO">Opening browser 'Chrome' to base url 'https://www.saucedemo.com/v1/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-10T17:15:55.022158" elapsed="1.875341"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-08-10T17:15:56.910485" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-08-10T17:15:56.897499" elapsed="0.012986"/>
+</kw>
+<status status="PASS" start="2025-08-10T17:15:55.021085" elapsed="1.889400"/>
+</kw>
+<kw name="Input Username" owner="keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-10T17:15:56.911490" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>id=user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-10T17:15:56.911490" elapsed="0.152751"/>
+</kw>
+<arg>standard_user</arg>
+<status status="PASS" start="2025-08-10T17:15:56.910485" elapsed="0.153756"/>
+</kw>
+<kw name="Input Password" owner="keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-10T17:15:57.065239" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-10T17:15:57.065239" elapsed="0.135046"/>
+</kw>
+<arg>secret_sauce</arg>
+<status status="PASS" start="2025-08-10T17:15:57.064241" elapsed="0.136044"/>
+</kw>
+<kw name="Submit Login Button" owner="keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-10T17:15:57.201287" level="INFO">Clicking button 'LOGIN'.</msg>
+<arg>LOGIN</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-10T17:15:57.201287" elapsed="0.864866"/>
+</kw>
+<status status="PASS" start="2025-08-10T17:15:57.200285" elapsed="0.866853"/>
+</kw>
+<kw name="Verify Success Message" owner="keywords">
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-08-10T17:15:58.072154" level="INFO">Verifying element 'class:product_label' contains exact text 'Products'.</msg>
+<arg>class:product_label</arg>
+<arg>Products</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-08-10T17:15:58.070144" elapsed="0.053553"/>
+</kw>
+<status status="PASS" start="2025-08-10T17:15:58.068144" elapsed="0.055553"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-10T17:15:58.124692" elapsed="2.177414"/>
+</kw>
+<status status="PASS" start="2025-08-10T17:15:55.019168" elapsed="5.283986"/>
+</test>
+<status status="PASS" start="2025-08-10T17:15:49.623870" elapsed="10.682283"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Testsuites" id="s1" pass="2" fail="0" skip="0">Testsuites</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

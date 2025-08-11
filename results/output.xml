@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.3 on win32)" generated="2025-08-11T10:59:41.453644" rpa="false" schemaversion="5">
+<suite id="s1" name="Robot" source="C:\Users\jendr\OneDrive\Documents\robot">
+<suite id="s1-s1" name="Applionparcel" source="C:\Users\jendr\OneDrive\Documents\robot\applionparcel">
+<suite id="s1-s1-s1" name="Apptest" source="C:\Users\jendr\OneDrive\Documents\robot\applionparcel\apptest.robot">
+<test id="s1-s1-s1-t1" name="Cek Tarif Test" line="7">
+<kw name="Given Start Android App" owner="keywords">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>http://localhost:4723/wd/hub</arg>
+<arg>platformName=${ANDROID_PLATFORM_NAME}</arg>
+<arg>deviceName=${ANDROID_DEVICE_NAME}</arg>
+<arg>platformVersion=${ANDROID_PLATFORM_VERSION}</arg>
+<arg>appPackage=${ANDROID_APP_PACKAGE}</arg>
+<arg>appActivity=${ANDROID_APP_ACTIVITY}</arg>
+<arg>automationName=${ANDROID_AUTOMATION_NAME}</arg>
+<arg>noReset=${ANDROID_NO_RESET}</arg>
+<doc>Opens a new application to given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2025-08-11T10:59:42.762479" elapsed="11.356714"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-08-11T10:59:55.121501" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-08-11T10:59:54.119714" elapsed="1.005359"/>
+</kw>
+<status status="PASS" start="2025-08-11T10:59:42.755128" elapsed="12.369945"/>
+</kw>
+<kw name="When Going to Cek Tarif Page" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-08-11T10:59:59.650811" level="INFO">xpath criteria: (//android.widget.ImageView[@content-desc="Ini merupakan sebuah gambar"])[5]</msg>
+<arg>xpath=(//android.widget.ImageView[@content-desc="Ini merupakan sebuah gambar"])[5]</arg>
+<doc>Waits until element specified with `locator` is visible.</doc>
+<status status="PASS" start="2025-08-11T10:59:55.135616" elapsed="4.515195"/>
+</kw>
+<kw name="Tap" owner="AppiumLibrary">
+<msg time="2025-08-11T11:00:09.440334" level="INFO">xpath criteria: (//android.widget.ImageView[@content-desc="Ini merupakan sebuah gambar"])[5]</msg>
+<arg>xpath=(//android.widget.ImageView[@content-desc="Ini merupakan sebuah gambar"])[5]</arg>
+<doc>Tap element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-11T10:59:59.651823" elapsed="9.790024"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-08-11T11:00:13.719283" level="INFO">criteria is com.lionparcel.services.consumer:id/txtToolbarTitle</msg>
+<arg>id=com.lionparcel.services.consumer:id/txtToolbarTitle</arg>
+<doc>Waits until element specified with `locator` is visible.</doc>
+<status status="PASS" start="2025-08-11T11:00:09.441847" elapsed="4.280040"/>
+</kw>
+<status status="PASS" start="2025-08-11T10:59:55.133607" elapsed="18.589239"/>
+</kw>
+<kw name="And Input Address" owner="keywords">
+<kw name="Tap" owner="AppiumLibrary">
+<msg time="2025-08-11T11:00:22.989330" level="INFO">criteria is com.lionparcel.services.consumer:id/edtDestinationAddress</msg>
+<arg>id=com.lionparcel.services.consumer:id/edtDestinationAddress</arg>
+<doc>Tap element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-11T11:00:13.735635" elapsed="9.253695"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2025-08-11T11:00:22.995021" level="INFO">Typing text 'Pangandaran' into text field 'id=com.lionparcel.services.consumer:id/edtRouteSearch'</msg>
+<msg time="2025-08-11T11:00:27.842241" level="INFO">criteria is com.lionparcel.services.consumer:id/edtRouteSearch</msg>
+<arg>id=com.lionparcel.services.consumer:id/edtRouteSearch</arg>
+<arg>${Address}</arg>
+<doc>Types the given `text` into text field identified by `locator`.</doc>
+<status status="PASS" start="2025-08-11T11:00:22.989330" elapsed="4.854925"/>
+</kw>
+<arg>Pangandaran</arg>
+<status status="PASS" start="2025-08-11T11:00:13.729285" elapsed="14.114970"/>
+</kw>
+<kw name="And Choose Top Address" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-08-11T11:00:32.192132" level="INFO">xpath criteria: (//android.widget.LinearLayout[@resource-id="com.lionparcel.services.consumer:id/llDestinationRoute"])[1]</msg>
+<arg>xpath=(//android.widget.LinearLayout[@resource-id="com.lionparcel.services.consumer:id/llDestinationRoute"])[1]</arg>
+<doc>Waits until element specified with `locator` is visible.</doc>
+<status status="PASS" start="2025-08-11T11:00:27.854454" elapsed="4.338708"/>
+</kw>
+<kw name="Tap" owner="AppiumLibrary">
+<msg time="2025-08-11T11:00:41.374846" level="INFO">xpath criteria: (//android.widget.LinearLayout[@resource-id="com.lionparcel.services.consumer:id/llDestinationRoute"])[1]</msg>
+<arg>xpath=(//android.widget.LinearLayout[@resource-id="com.lionparcel.services.consumer:id/llDestinationRoute"])[1]</arg>
+<doc>Tap element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-11T11:00:32.193162" elapsed="9.181684"/>
+</kw>
+<status status="PASS" start="2025-08-11T11:00:27.849352" elapsed="13.526522"/>
+</kw>
+<kw name="Then Submit Cek Tarif" owner="keywords">
+<kw name="Tap" owner="AppiumLibrary">
+<arg>Android=new UiSelector().resourceId("com.lionparcel.services.consumer:id/btnCheckTariff")</arg>
+<doc>Tap element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-11T11:00:41.385825" elapsed="9.185011"/>
+</kw>
+<kw name="Element Should Be Visible" owner="AppiumLibrary">
+<arg>Android=new UiSelector().className("android.widget.LinearLayout").instance(11)</arg>
+<doc>Verifies that element identified with locator is visible.</doc>
+<status status="PASS" start="2025-08-11T11:00:50.570836" elapsed="4.295625"/>
+</kw>
+<kw name="Tap" owner="AppiumLibrary">
+<arg>Android=new UiSelector().text("Rp22.500")</arg>
+<doc>Tap element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-11T11:00:54.872356" elapsed="9.219689"/>
+</kw>
+<kw name="Tap" owner="AppiumLibrary">
+<arg>Android=new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().resourceId("com.lionparcel.services.consumer:id/txtTotalTariffEstimation"))</arg>
+<doc>Tap element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-11T11:01:04.092045" elapsed="12.708584"/>
+</kw>
+<status status="PASS" start="2025-08-11T11:00:41.381347" elapsed="35.421404"/>
+</kw>
+<kw name="Then Verify Total Tariff" owner="keywords">
+<kw name="Element Text Should Be" owner="AppiumLibrary">
+<msg time="2025-08-11T11:01:16.823106" level="INFO">Verifying element 'Android=new UiSelector().resourceId("com.lionparcel.services.consumer:id/txtTotalTariffEstimation")' contains exactly text 'Rp22.500'.</msg>
+<arg>Android=new UiSelector().resourceId("com.lionparcel.services.consumer:id/txtTotalTariffEstimation")</arg>
+<arg>${text}</arg>
+<doc>Verifies element identified by ``locator`` exactly contains text ``expected``.</doc>
+<status status="PASS" start="2025-08-11T11:01:16.818058" elapsed="4.347126"/>
+</kw>
+<arg>Rp22.500</arg>
+<status status="PASS" start="2025-08-11T11:01:16.812309" elapsed="4.352875"/>
+</kw>
+<tag>Positive</tag>
+<status status="PASS" start="2025-08-11T10:59:42.730555" elapsed="98.440631"/>
+</test>
+<test id="s1-s1-s1-t2" name="Cek Tarif Negative Test" line="16">
+<kw name="Given Start Android App" owner="keywords">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>http://localhost:4723/wd/hub</arg>
+<arg>platformName=${ANDROID_PLATFORM_NAME}</arg>
+<arg>deviceName=${ANDROID_DEVICE_NAME}</arg>
+<arg>platformVersion=${ANDROID_PLATFORM_VERSION}</arg>
+<arg>appPackage=${ANDROID_APP_PACKAGE}</arg>
+<arg>appActivity=${ANDROID_APP_ACTIVITY}</arg>
+<arg>automationName=${ANDROID_AUTOMATION_NAME}</arg>
+<arg>noReset=${ANDROID_NO_RESET}</arg>
+<doc>Opens a new application to given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2025-08-11T11:01:21.198859" elapsed="11.492607"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-08-11T11:01:33.693641" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-08-11T11:01:32.692377" elapsed="1.001264"/>
+</kw>
+<status status="PASS" start="2025-08-11T11:01:21.193336" elapsed="12.500305"/>
+</kw>
+<kw name="When Going to Cek Tarif Page" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-08-11T11:01:38.267448" level="INFO">xpath criteria: (//android.widget.ImageView[@content-desc="Ini merupakan sebuah gambar"])[5]</msg>
+<arg>xpath=(//android.widget.ImageView[@content-desc="Ini merupakan sebuah gambar"])[5]</arg>
+<doc>Waits until element specified with `locator` is visible.</doc>
+<status status="PASS" start="2025-08-11T11:01:33.721673" elapsed="4.547572"/>
+</kw>
+<kw name="Tap" owner="AppiumLibrary">
+<msg time="2025-08-11T11:01:48.173258" level="INFO">xpath criteria: (//android.widget.ImageView[@content-desc="Ini merupakan sebuah gambar"])[5]</msg>
+<arg>xpath=(//android.widget.ImageView[@content-desc="Ini merupakan sebuah gambar"])[5]</arg>
+<doc>Tap element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-11T11:01:38.269245" elapsed="9.906229"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2025-08-11T11:01:52.448596" level="INFO">criteria is com.lionparcel.services.consumer:id/txtToolbarTitle</msg>
+<arg>id=com.lionparcel.services.consumer:id/txtToolbarTitle</arg>
+<doc>Waits until element specified with `locator` is visible.</doc>
+<status status="PASS" start="2025-08-11T11:01:48.176748" elapsed="4.271848"/>
+</kw>
+<status status="PASS" start="2025-08-11T11:01:33.703490" elapsed="18.745106"/>
+</kw>
+<kw name="And Input Address" owner="keywords">
+<kw name="Tap" owner="AppiumLibrary">
+<msg time="2025-08-11T11:02:02.339444" level="INFO">criteria is com.lionparcel.services.consumer:id/edtDestinationAddress</msg>
+<arg>id=com.lionparcel.services.consumer:id/edtDestinationAddress</arg>
+<doc>Tap element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-11T11:01:52.454581" elapsed="9.884863"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2025-08-11T11:02:02.347184" level="INFO">Typing text 'I' into text field 'id=com.lionparcel.services.consumer:id/edtRouteSearch'</msg>
+<msg time="2025-08-11T11:02:07.220630" level="INFO">criteria is com.lionparcel.services.consumer:id/edtRouteSearch</msg>
+<arg>id=com.lionparcel.services.consumer:id/edtRouteSearch</arg>
+<arg>${Address}</arg>
+<doc>Types the given `text` into text field identified by `locator`.</doc>
+<status status="PASS" start="2025-08-11T11:02:02.340957" elapsed="4.882154"/>
+</kw>
+<arg>I</arg>
+<status status="PASS" start="2025-08-11T11:01:52.451317" elapsed="14.771794"/>
+</kw>
+<kw name="Then Verify Validation Search" owner="keywords">
+<kw name="Element Text Should Be" owner="AppiumLibrary">
+<msg time="2025-08-11T11:02:07.237060" level="INFO">Verifying element 'xpath=//android.widget.TextView[@resource-id="com.lionparcel.services.consumer:id/txtErrorMessage"]' contains exactly text 'Minimal 3 karakter'.</msg>
+<msg time="2025-08-11T11:02:11.457407" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="com.lionparcel.services.consumer:id/txtErrorMessage"]</msg>
+<arg>xpath=//android.widget.TextView[@resource-id="com.lionparcel.services.consumer:id/txtErrorMessage"]</arg>
+<arg>${text}</arg>
+<doc>Verifies element identified by ``locator`` exactly contains text ``expected``.</doc>
+<status status="PASS" start="2025-08-11T11:02:07.233295" elapsed="4.224112"/>
+</kw>
+<arg>Minimal 3 karakter</arg>
+<status status="PASS" start="2025-08-11T11:02:07.228693" elapsed="4.228714"/>
+</kw>
+<tag>Negative</tag>
+<status status="PASS" start="2025-08-11T11:01:21.186226" elapsed="50.277076"/>
+</test>
+<status status="PASS" start="2025-08-11T10:59:41.618729" elapsed="149.869010"/>
+</suite>
+<status status="PASS" start="2025-08-11T10:59:41.595420" elapsed="149.903211"/>
+</suite>
+<status status="PASS" start="2025-08-11T10:59:41.483634" elapsed="150.020084"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">Negative</stat>
+<stat pass="1" fail="0" skip="0">Positive</stat>
+</tag>
+<suite>
+<stat name="Robot" id="s1" pass="2" fail="0" skip="0">Robot</stat>
+<stat name="Applionparcel" id="s1-s1" pass="2" fail="0" skip="0">Robot.Applionparcel</stat>
+<stat name="Apptest" id="s1-s1-s1" pass="2" fail="0" skip="0">Robot.Applionparcel.Apptest</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
